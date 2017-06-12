@@ -1,0 +1,79 @@
+Project 1 -- CS 5610
+ 
+Project Description (project1)
+
+Visit programmable web and research an API that might interest you. If you can't find an API of interest, search the web for an API for a domain of interest
+ 
+For this project,  I plan to use the spoonacular API from programmable web.  
+ 
+In your GitHub wiki, create a web page called Project
+Provide a 300 to 500 word description of your project
+ 
+As a community nutritionist,  I am interested in creating portals for individuals to create healthy meal plans. Web development offers an opportunity to create healthier dietary behaviors through connecting every day users to nutrition professionals.  For this application, I will focus on providing meal plans for individuals with hypertension and connecting them with nutrition coaches that will provide guidance on their weekly diets.  
+ 
+For domain objects,  I plan to have the individual meal plans serve as the primary domain.  Meal plans will display a month of user meals and individual meals will be displayed in calendar format through the use of the spoonacular API.  Users will be able to select to view a monthly view,  a weekly view or a daily view.  Within each view,  users will be able to select whether they had consumed a meal or not.  If the recommended meals are not consumed,  users will be prompted to enter what they did eat.  
+ 
+Both Nutrition Coaches and Users will see user meal plans.  Individual meals within meal plans will be clickable within this calendar format.  When users click on individual meals,  they will be able to see recipe instructions, ingredients and nutrition information for the respective meals.  
+ 
+Nutrition Coaches and Users will have the opportunity to interact with one another through messaging and weekly To Do’s sent by the nutritionist.  This system will focus on providing users with options based upon their initial preferences.  Low-sodium diets will be assigned to participants through user preferences.  Nutrition Coaches will aid users in selecting daily health goals in the form of to Do’s to enhance user accountability to their health plans.  
+ 
+Nutritionist will have the opportunity to work with many users.  Nutirtionist will have a main portal that shows all of their current users.  Nutrition coaches will be able to click through users and gain access to the users most recent data and messages.  Nutritionist can reply to user messages and provide To Do list to Users.  
+ 
+This site will also allow Nutritionist to assign educational modules to participants according to their preferences.  These educational models will include information on stress management, hypertension self-management,  and the Dietary Approaches to Stop Hypertension.  Nutritionist will also have Modules that are available for training on Motivational Interviewing,  cognitive behavioral therapy, and additional resources to send to participants on hypertension management.  
+ 
+Admins will have the ability to maintain both nutrition coach and user accounts.  Admins will see the activities for all accounts and track usage within the application.  
+ 
+Include a problem statement
+ 
+Low quality diet is the largest cause of hypertension within the US.  
+ 
+Include a high level description of your proposed solution
+ 
+We propose a nutrition Coaching platform to assist individuals with hypertension create simple and healthy low-sodium diets.  
+ 
+Describe at least 3 potential domain objects
+ 
+Meal Plans, Recipes,  Ingredients 
+ 
+Describe at least 3 potential human users for your domain
+ 
+Nutrition Coaches,  Individuals with Hypertension,  Community Nutritionist 
+For each human user, list at least 3 goals the user could accomplish using your Website
+Nutrition Coach
+Observe User Meal Plans 
+Edit User Meal Plans 
+Provide Weekly Dietary Guidance
+Message Users
+Individuals with Hypertension 
+Select Meal Plans 
+Receive recipe guidance
+Receive Dietary Feedback 
+Message Nutrition Coach
+Community Nutritionists 
+Select Community Nutrition Plans 
+Register Community Users 
+Message Group 
+ 
+For each human user, list at least 2 relations with other users
+Nutrition Coach 
+Weekly Dietary Guidance (To Do’s)
+Message Users
+Individuals with Hypertension
+Message Nutrition Coach
+Let Nutrition Coach know what they’ve eaten 
+Community Nutritionist
+MEssage Community Group
+Provide Weekly plans to the group
+For each human user, list at least 2 relations with domain objects
+Nutrition Coach 
+Provide User with Meal Plan 
+Provide Edits to Meal Plan
+Individuals with Hypertension 
+Design their Own Meal Plan/Edit Meal Plan 
+Follow Meal Recipes 
+Community Nutritionist
+Design Meal Plans
+Follow Meal REcipes
+For each domain object, list at least 2 relations with other domain objects
+Meal plans can have individual meals changed 
+Individual Meals can have ingredients changed.  
